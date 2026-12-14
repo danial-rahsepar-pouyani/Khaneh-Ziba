@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background: #f6f7f4;
+    color: #263b35;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+.cart-header {
+    background: #244b3e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.cart-header nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cart-header nav a {
+    color: white;
+}
+
+.cart-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.cart-container h1 {
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.cart-items {
+    display: grid;
+    gap: 18px;
+}
+
+.cart-item {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.cart-item h3 {
+    font-size: 18px;
+}
+
+.cart-item p {
+    color: #777;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quantity-controls button {
+    border: none;
+    background: #e7eee9;
+    color: #244b3e;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.remove-button {
+    background: #fbe8e8;
+    color: #bd3030;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.cart-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 19px;
+}
+
+.continue-link {
+    display: inline-block;
+    background: #244b3e;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.empty-message {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 14px;
+    color: #777;
+}
+
+footer {
+    background: #244b3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 70px;
+}
+
+@media (max-width: 600px) {
+    .cart-header {
+        flex-direction: column;
+    }
+
+    .cart-header nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .cart-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .total-row {
+        font-size: 16px;
+    }
+}
