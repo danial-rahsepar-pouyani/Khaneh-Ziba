@@ -134,3 +134,23 @@
         padding: 18px;
     }
 }
+
+product-tools {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.product-tools input,
+.product-tools select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  min-width: 200px;
+}
+
+.product-tools input {
+  flex: 1;
+}

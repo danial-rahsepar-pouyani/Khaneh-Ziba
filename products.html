@@ -38,6 +38,20 @@
             <h1>محصولات خانه‌زیبا</h1>
             <p>محصولات زیبا و کاربردی برای خانه‌ای دلنشین</p>
         </section>
+        <section class="product-tools">
+     <input
+     type="search"
+     id="productSearch"
+     placeholder="جست‌وجوی محصول..."
+     >
+
+     <select id="categoryFilter">
+     <option value="all">همه دسته‌بندی‌ها</option>
+     <option value="kitchen">آشپزخانه</option>
+     <option value="home">لوازم خانه</option>
+     <option value="decoration">دکوراسیون</option>
+     </select>
+     </section>
 
         <section class="products-grid" aria-label="فهرست محصولات">
 
@@ -69,7 +83,7 @@
 </button>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-category="decoration">
                 <div class="product-image" aria-hidden="true">🏺</div>
                 <h2>گلدان دکوراتیو</h2>
                 <p>انتخابی زیبا برای دکوراسیون خانه</p>
@@ -140,5 +154,6 @@
     </div>
 </footer>
 <script src="js/cart.js"></script>
+<script src="js/search.js"></script>
 </body>
 </html>
